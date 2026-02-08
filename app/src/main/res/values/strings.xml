@@ -1,6 +1,8 @@
-
 <resources>
     <string name="app_name">WeatherApp</string>
     <string name="unit_switch_text">Use Celsius</string>
     <string name="save_button_text">Save Settings</string>
+    <string name="go_to_weather">Go to Weather</string>
+    <string name="go_to_settings">Go to Settings</string>
+    <string name="go_to_favorites">Go to Favorites</string>
 </resources>
